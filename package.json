@@ -1,0 +1,31 @@
+{
+
+  "name": "pure-node-server",
+  "version": "1.0.0",
+  "description": "A pure node JS server (express or related framework not used)",
+  "homepage": "https://github.com/AnthonyH-783/pure-node-server#readme",
+  "bugs": {
+    "url": "https://github.com/AnthonyH-783/pure-node-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnthonyH-783/pure-node-server.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "prestart": "npm run build"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
